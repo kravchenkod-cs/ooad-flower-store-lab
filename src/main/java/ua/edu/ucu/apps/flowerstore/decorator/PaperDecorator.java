@@ -2,19 +2,19 @@ package ua.edu.ucu.apps.flowerstore.decorator;
 
 import ua.edu.ucu.apps.flowerstore.store.Item;
 
-/** TODO: see the price in the README. */
+/** Adds 13 to the price. */
 public class PaperDecorator extends ItemDecorator {
     public PaperDecorator(Item item) {
         super(item);
     }
 
     @Override
-    public double getPrice() {
-        throw new UnsupportedOperationException("TODO");
+    protected double extraPrice() {
+        return 13;
     }
 
     @Override
-    public String getDescription() {
-        throw new UnsupportedOperationException("TODO");
+    protected String extraDescription() {
+        return "wrapped in paper";
     }
 }
